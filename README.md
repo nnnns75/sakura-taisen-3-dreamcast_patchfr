@@ -1,6 +1,7 @@
-# Sakura Taisen 3 ~Paris brûle-t-il ?~ — patch français (Dreamcast)
+# Sakura Taisen 3 : Paris brûle-t-il ? 
+patch français (Dreamcast) サクラ大戦3 〜巴里は燃えているか〜
 
-Traduction française non officielle du **disque 1** de *Sakura Taisen 3 ~Pari wa Moeteiru ka~*
+Traduction française non officielle du **disque 1** de *Sakura Taisen 3 Pari wa Moeteiru ka*
 (Sega / Red, Dreamcast, Japon), réalisée directement depuis le japonais. + aide IA
 
 **by nnnns75**
