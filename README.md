@@ -47,13 +47,15 @@ sont possibles. Tout signalement est utile (onglet *Issues*, avec une capture).
 
 ## Comment appliquer le patch
 
-> Les fichiers de patch (version **v1**) ne sont pas encore publiés.
+> **Télécharger le patch v1 : [page de la Release](https://github.com/nnnns75/sakura-taisen-3-dreamcast_patchfr/releases/tag/patch_fr_v1)**
+> (`sakurataisenfr_v1.xdelta`, recommandé, ou `sakurataisenfr_v1.dcp`).
+>
 > Ce dépôt ne contient **aucun fichier du jeu** : il faut posséder son propre exemplaire et en faire
 > soi-même la copie (dump).
 
 ### Ce qu'il faut
 
-1. **Le fichier `sakurataisenfr_v1.xdelta`.**
+1. **Le fichier [`sakurataisenfr_v1.xdelta`](https://github.com/nnnns75/sakura-taisen-3-dreamcast_patchfr/releases/download/patch_fr_v1/sakurataisenfr_v1.xdelta)** (213 Mo).
 2. **Un dump japonais du disque 1 au format `.cue` / `.bin`**, c'est-à-dire ces quatre fichiers :
 
    ```
