@@ -1,7 +1,7 @@
 # Sakura Taisen 3 ~Paris brûle-t-il ?~ — patch français (Dreamcast)
 
 Traduction française non officielle du **disque 1** de *Sakura Taisen 3 ~Pari wa Moeteiru ka~*
-(Sega / Red, Dreamcast, Japon), réalisée directement depuis le japonais.
+(Sega / Red, Dreamcast, Japon), réalisée directement depuis le japonais. + aide IA
 
 **by nnnns75**
 
@@ -37,7 +37,7 @@ Les accents français sont pris en charge.
 Vérifié en jeu (Flycast) : démarrage, menu principal, carte mémoire, liste des fichiers, prologue,
 premier carton d'épisode, premiers dialogues et sous-titres des vidéos.
 
-**Pas encore vérifié en jeu** : la plus grande partie de l'aventure, les cartons 2 à 5, le casino,
+**Pas encore vérifié en jeu** : la plus grande partie de l'aventure j'ai joué à 10%, les cartons 2 à 5, le casino,
 les mini-jeux, l'écran de l'équipe et le patch `.dcp`. Le patch n'a pas été essayé sur une vraie
 console.
 
