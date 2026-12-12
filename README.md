@@ -51,6 +51,13 @@ sont possibles. Tout signalement est utile (onglet *Issues*, avec une capture).
 > Ce dépôt ne contient **aucun fichier du jeu** : il faut posséder son propre exemplaire et en faire
 > soi-même la copie (dump).
 
+Version actuelle : **v1**.
+
+| Fichier | SHA-256 |
+|---|---|
+| `sakurataisenfr_v1.xdelta` | `6371e19584b9e0a743b5449ecd16e8e48e84a28e672298d8b06533a93c21792f` |
+| `sakurataisenfr_v1.dcp` | `6d112a47db5d9b00fc96d07261c8ace8f0c4823c62ad416b6f0834f57c5fc6f1` |
+
 ### Patch `.xdelta` (Steam Deck, Linux, Windows)
 
 Le patch s'applique à la **piste 3** d'un dump `.cue` / `.bin` japonais du disque 1 :
@@ -68,7 +75,7 @@ Il faut l'outil `xdelta3` (absent de SteamOS par défaut) ou une interface comme
 
    ```bash
    N="Sakura Taisen 3 - Paris wa Moeteiru ka (Japan) (Disc 1) (Track 3).bin"
-   xdelta3 -d -s "$N" ST3_FR_cd1_final_track3.xdelta piste3_fr.bin
+   xdelta3 -d -s "$N" sakurataisenfr_v1.xdelta piste3_fr.bin
    mv piste3_fr.bin "$N"
    ```
 
