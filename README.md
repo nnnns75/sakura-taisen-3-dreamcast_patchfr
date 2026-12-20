@@ -153,9 +153,9 @@ appliquez. **Cette variante n'a pas été testée en jeu** ; préférez le `.xde
 
 Somme SHA-256 : `6d112a47db5d9b00fc96d07261c8ace8f0c4823c62ad416b6f0834f57c5fc6f1`
 
-## Disque 2 : patch `patch_fr_cd2_v1`
+## Disque 2 : patch `patch_fr_v2`
 
-> **Télécharger : [page de la Release](https://github.com/nnnns75/sakura-taisen-3-dreamcast_patchfr/releases/tag/patch_fr_cd2_v1)**
+> **Télécharger : [page de la Release](https://github.com/nnnns75/sakura-taisen-3-dreamcast_patchfr/releases/tag/patch_fr_v2)**
 > (`sakurataisenfr_v1_cd2.xdelta`, recommandé, 137 Mo, ou `sakurataisenfr_v1_cd2.dcp`, 238 Mo).
 
 Même méthode que pour le disque 1, avec le dump japonais du **disque 2** (`... (Disc 2).cue` et ses trois
