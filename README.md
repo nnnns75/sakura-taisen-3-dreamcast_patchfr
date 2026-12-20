@@ -1,7 +1,7 @@
 # Sakura Taisen 3 : Paris brûle-t-il ? 
 patch français (Dreamcast) サクラ大戦3 〜巴里は燃えているか〜
 
-Traduction française non officielle du **disque 1** de *Sakura Taisen 3 Pari wa Moeteiru ka*
+Traduction française non officielle des **disques 1 et 2** de *Sakura Taisen 3 Pari wa Moeteiru ka*
 (Sega / Red, Dreamcast, Japon), réalisée directement depuis le japonais. + aide IA
 
 **by nnnns75**
@@ -22,23 +22,32 @@ Captures prises dans l'émulateur Flycast.
 - **Menus et messages système** : carte mémoire, sauvegardes, options, menu Start, noms des lieux.
 - **Images** : menu principal, interface des combats, mini-jeux et casino, écran de l'équipe, bonus,
   cartons de titre des épisodes 1 à 5.
-- **Vidéos** : 22 vidéos sous-titrées.
+- **Vidéos** : 22 vidéos sous-titrées sur le disque 1, 12 sur le disque 2.
+
+**Disque 2** : toutes les répliques (épisodes 6 à 9), les ordres et messages de combat des cartes 7 à 11, l'interface
+des combats, les cartons de titre des épisodes 6 à 9 et les annonces du prochain épisode.
 
 Les accents français sont pris en charge.
 
 ## Ce qui reste en japonais
 
 - Le logo du jeu et les logos du casino.
+- Sur le disque 2 : la chanson de H120 et l'ouverture OP2, les vidéos sans parole, les cris d'attaque.
 - La chanson du générique d'ouverture et les courtes vidéos de cris d'attaque (sans sous-titres).
 - Le navigateur en ligne *Dream Passport* (service fermé).
-- Les autres disques du jeu (CD2 à CD4, Movie Disc, Drama Download Disc).
+- Les autres disques du jeu (CD3 et CD4 s'ils existent pour votre version, Movie Disc, Drama Download Disc).
 
 ## État des tests
 
 Vérifié en jeu (Flycast) : démarrage, menu principal, carte mémoire, liste des fichiers, prologue,
 premier carton d'épisode, premiers dialogues et sous-titres des vidéos.
 
-**Pas encore vérifié en jeu** : la plus grande partie de l'aventure j'ai joué à 10%, les cartons 2 à 5, le casino,
+**Disque 2 : jamais lancé en jeu.** Le patch a été construit et vérifié fichier par fichier (l'image
+contient bien tous les fichiers traduits), mais aucun écran n'a été vu dans l'émulateur : affichage des
+choix, cartons 6 à 9, combats, vidéos. Les sous-titres de H116, H152, H309, H310 et ERI_G1 viennent d'une
+transcription douteuse.
+
+**Pas encore vérifié en jeu (disque 1)** : la plus grande partie de l'aventure j'ai joué à 10%, les cartons 2 à 5, le casino,
 les mini-jeux, l'écran de l'équipe et le patch `.dcp`. Le patch n'a pas été essayé sur une vraie
 console.
 
@@ -143,6 +152,33 @@ Somme du patch `sakurataisenfr_v1.xdelta` :
 appliquez. **Cette variante n'a pas été testée en jeu** ; préférez le `.xdelta`.
 
 Somme SHA-256 : `6d112a47db5d9b00fc96d07261c8ace8f0c4823c62ad416b6f0834f57c5fc6f1`
+
+## Disque 2 : patch `patch_fr_cd2_v1`
+
+> **Télécharger : [page de la Release](https://github.com/nnnns75/sakura-taisen-3-dreamcast_patchfr/releases/tag/patch_fr_cd2_v1)**
+> (`sakurataisenfr_v1_cd2.xdelta`, recommandé, 137 Mo, ou `sakurataisenfr_v1_cd2.dcp`, 238 Mo).
+
+Même méthode que pour le disque 1, avec le dump japonais du **disque 2** (`... (Disc 2).cue` et ses trois
+`.bin`). Le patch ne modifie que la **piste 3** :
+
+```bash
+N="Sakura Taisen 3 - Paris wa Moeteiru ka (Japan) (Disc 2) (Track 3).bin"
+xdelta3 -d -s "$N" sakurataisenfr_v1_cd2.xdelta piste3_fr.bin && mv piste3_fr.bin "$N"
+```
+
+(ou Delta Patcher, étapes de la méthode 1, avec `sakurataisenfr_v1_cd2.xdelta`.)
+
+| Piste 3 du disque 2 | Taille (octets) | SHA-256 |
+|---|---|---|
+| Japonaise (avant le patch) | 1 185 760 800 | `11d431e9702b3501b05e5c501fc0a5677e8043390789274f8ab3664e91dacde6` |
+| Française (après le patch) | 1 185 760 800 | `bcd31921069ca59c6393dc0bdbc6d345a0bc5b4b1a953fd09bb5e1651448ed21` |
+
+Sommes SHA-256 des patchs :
+
+- `sakurataisenfr_v1_cd2.xdelta` : `f2698f03e3a3575a31fd556daec82a0f6c4f2d043545007a9d5ec4cbfdb1b6e1`
+- `sakurataisenfr_v1_cd2.dcp` : `692df50ad5a642fa8ada738d2f1ea342bcbdeea4312173aa611f71906633236a` (non testé en jeu)
+
+Pour jouer, utilisez de préférence une sauvegarde du disque 1 (carte mémoire) : changez de disque quand le jeu le demande.
 
 ## Crédits
 
